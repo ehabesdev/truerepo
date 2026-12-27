@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+# Scan output names third-party repositories. Review by hand before publishing any of it.
+data/
+cache/
+report.json
+report.md

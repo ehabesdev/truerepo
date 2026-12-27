@@ -1,0 +1,31 @@
+[build-system]
+# Not setuptools: pip on Ubuntu 22.04 would use the system's old one and install an empty package.
+requires = ["flit_core>=3.12,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "truerepo"
+dynamic = ["version"]
+description = "Find repositories that closely resemble a GitHub project, and show the evidence."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "ehabesdev" }]
+keywords = ["github", "git", "lookalike", "supply-chain", "open-source"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ehabesdev/truerepo"
+Issues = "https://github.com/ehabesdev/truerepo/issues"
+
+[project.scripts]
+truerepo = "truerepo.cli:main"
