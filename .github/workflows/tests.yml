@@ -26,12 +26,36 @@ jobs:
       - run: python -m unittest discover -s tests -t .
       - run: python -m pip install .
       - run: truerepo --version
-      # The tests need no network. This step does: it looks for lookalikes of this project itself.
+
+  # The tests need no network. This job does: it looks for lookalikes of this project itself,
+  # on one system after the other, because GitHub counts the searches of all of them together.
+  live:
+    name: live check, ${{ matrix.os }}
+    needs: test
+    if: github.event_name == 'push'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
+      - run: python -m pip install .
       # The result may name repositories of other people, so it stays out of the public log.
-      # GitHub limits what its shared runners may read, and that must not look like a failed test.
-      - run: truerepo check ${{ github.repository }} > check.txt
-        if: github.event_name == 'push'
+      # GitHub may be slow or refuse to answer, and that must not look like a failed test.
+      - name: truerepo check
         continue-on-error: true
         timeout-minutes: 10
+        shell: bash
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          PROJECT: ${{ github.repository }}
+        run: |
+          truerepo check $PROJECT > check.txt || [ $? -eq 1 ]  # 1: not everything could be read
+          sed -n "s#^Not fully read, try again later: $PROJECT: #::warning::#p" check.txt
+          sed -n 2p check.txt | grep "source files"  # only there if git could read the project
