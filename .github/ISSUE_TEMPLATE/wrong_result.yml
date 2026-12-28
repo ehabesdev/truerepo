@@ -1,0 +1,52 @@
+name: Wrong or missing result
+description: TrueRepo missed a lookalike, or what it says about a repository is not right.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please write only what can be seen in the repositories, and do not accuse anyone: a copy is often allowed.
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: truerepo check owner/name
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Repository that is missing or judged wrongly
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and why?
+      description: For example, which files, commits or README sentences are the same.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      description: The part about this repository, if there is one.
+      render: text
+  - type: dropdown
+    id: token
+    attributes:
+      label: Was a GITHUB_TOKEN set?
+      description: Without one, TrueRepo does not search by code. Never paste the token itself.
+      options:
+        - "Yes"
+        - "No"
+        - I do not know
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of `truerepo --version`.
+    validations:
+      required: true

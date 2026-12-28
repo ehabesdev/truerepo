@@ -1,0 +1,35 @@
+name: Error
+description: TrueRepo stops, hangs or shows an error message.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Never paste your GITHUB_TOKEN. For a security problem, use the [security policy](https://github.com/ehabesdev/truerepo/security/policy) instead.
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      placeholder: truerepo check owner/name
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What happened?
+      description: The whole error message, or the last lines before it stopped.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: The output of `truerepo --version`, `python --version` and `git --version`, and your operating system.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: For example, whether it happens every time.
