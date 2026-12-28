@@ -9,6 +9,7 @@
   <a href="https://github.com/ehabesdev/truerepo/actions/workflows/tests.yml"><img alt="Testler" src="https://github.com/ehabesdev/truerepo/actions/workflows/tests.yml/badge.svg"></a>
   <a href="pyproject.toml"><img alt="Python 3.10 veya üstü" src="https://img.shields.io/badge/python-3.10%2B-3776ab"></a>
   <a href="LICENSE"><img alt="MIT lisansı" src="https://img.shields.io/badge/lisans-MIT-2ea44f"></a>
+  <a href="https://hits.sh/github.com/ehabesdev/truerepo/"><img alt="Bu sayfanın görüntülenme sayısı" src="https://hits.sh/github.com/ehabesdev/truerepo.svg?label=g%C3%B6r%C3%BCnt%C3%BClenme&amp;color=3776ab"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>Türkçe</b></p>
