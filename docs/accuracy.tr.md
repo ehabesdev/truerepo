@@ -24,12 +24,12 @@ Ardından bir proje ile bir adaydan oluşan 151 çift değerlendirildi:
 - ilk üç grubun bütün sonuçları ve TrueRepo'nun karar veremediği bütün sonuçlar
 - öteki gruplardan ve TrueRepo'nun listelemediği adaylardan rastgele örnekler
 
-Çiftleri insanlar değil, yapay zekâ ajanları değerlendirdi: Claude Opus 5.6, kısmen Claude Opus
-4.8. TrueRepo'nun kendisi sabit kurallarla çalışır, yapay zekâ kullanmaz. Her çiftte iki ajan,
-TrueRepo'nun ne dediğini bilmeden iki depoyu da okudu. Farklı sonuca vardıkları veya emin
-olamadıkları 17 çiftte üçüncü bir ajan karar verdi. Ajanlar için kopya, projeyle ortak
-commit'leri, aynı kalmış veya düzenlenmiş on kadar dosyası ya da birkaç ortak README cümlesi
-olan depoydu. Bu, TrueRepo'nun kendi kopya anlayışına yakındır.
+Çiftleri insanlar değil, yapay zekâ ajanları değerlendirdi. TrueRepo'nun kendisi sabit
+kurallarla çalışır, yapay zekâ kullanmaz. Her çiftte iki ajan, TrueRepo'nun ne dediğini
+bilmeden iki depoyu da okudu. Farklı sonuca vardıkları veya emin olamadıkları 17 çiftte üçüncü
+bir ajan karar verdi. Ajanlar için kopya, projeyle ortak commit'leri, aynı kalmış veya
+düzenlenmiş on kadar dosyası ya da birkaç ortak README cümlesi olan depoydu. Bu, TrueRepo'nun
+kendi kopya anlayışına yakındır.
 
 TrueRepo'nun kuralları ilk cevap okunmadan önce kesinleşti ve sonra değiştirilmedi.
 
@@ -100,10 +100,10 @@ Aynı 100 projenin taraması 27 Aralık'ta bu aramayla yinelendi:
 | Ortak dosya az veya yok | 223 | 223 |
 
 Yeni 318 sonucun 52'si değerlendirildi: "Kopya, yeni indirme bağlantısı" grubundaki 16'sının
-hepsi ve öteki üç gruptan rastgele örnekler. Her çifti iki ajan (Claude Fable 5.2), TrueRepo'nun
-grubunu bilmeden okudu. Üç soruyu yanıtladılar: İki deponun kayda değer bir ortak bölümü var mı?
-README kendine ait bir indirme sunuyor mu? Depo, README'sinde ya da açıklamasında projeyi kaynağı
-olarak anıyor mu? İki ajan 52 çiftin hepsinde aynı yanıtları verdi.
+hepsi ve öteki üç gruptan rastgele örnekler. Her çifti iki ajan, TrueRepo'nun grubunu bilmeden
+okudu. Üç soruyu yanıtladılar: İki deponun kayda değer bir ortak bölümü var mı? README kendine
+ait bir indirme sunuyor mu? Depo, README'sinde ya da açıklamasında projeyi kaynağı olarak
+anıyor mu? İki ajan 52 çiftin hepsinde aynı yanıtları verdi.
 
 | Grup | Yeni | Değerlendirilen | Doğru |
 |---|---:|---:|---:|
@@ -198,11 +198,11 @@ birkaç dosya pek bir şey söylemez. Taramada 399 yeni sonucun 175'i bu notu ta
 165'i iki projeye ait. Böyle sonuçlar sayılmazsa kopyası olan proje sayısı 84 değil 82'dir.
 
 Yeni 399 sonucun 69'u değerlendirildi: "Kopya, yeni indirme bağlantısı" grubunda notu taşımayan
-27 sonucun hepsi, öteki üç gruptan rastgele örnekler ve notu taşıyan 8 sonuç. Her çifti iki ajan
-(Claude Opus 5.6), TrueRepo'nun grubunu ve notunu bilmeden okudu; farklı yanıt verdikleri tek
-çiftte üçüncü bir ajan karar verdi. Ajanlar [yukarıdaki](#commitlere-göre-arama) üç sorunun
-yanında iki soruyu daha yanıtladı: Ortak bölüm projenin kendi işi mi, yoksa bir kitaplıktan ya
-da daha eski bir projeden mi geliyor? Bu bölüm önce kimdeydi?
+27 sonucun hepsi, öteki üç gruptan rastgele örnekler ve notu taşıyan 8 sonuç. Her çifti iki
+ajan, TrueRepo'nun grubunu ve notunu bilmeden okudu; farklı yanıt verdikleri tek çiftte üçüncü
+bir ajan karar verdi. Ajanlar [yukarıdaki](#commitlere-göre-arama) üç sorunun yanında iki
+soruyu daha yanıtladı: Ortak bölüm projenin kendi işi mi, yoksa bir kitaplıktan ya da daha eski
+bir projeden mi geliyor? Bu bölüm önce kimdeydi?
 
 Bundan sonra iki notun kuralı da değişti, çünkü [aşağıdaki deneme](#kopyanın-adını-yazarsanız)
 asıl projenin kendisinin de işaretlenebildiğini gösterdi: O zamana kadar bir sonuç, kendi
