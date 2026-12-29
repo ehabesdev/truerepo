@@ -23,11 +23,11 @@ Then 151 pairs of a project and a candidate were judged:
 - all results in the first three groups, and all that TrueRepo could not judge
 - random samples of the other groups, and of the candidates that TrueRepo did not list
 
-AI agents judged the pairs, not people: Claude Opus 5.6, in part Claude Opus 4.8. TrueRepo
-itself uses fixed rules and no AI. Two agents read both repositories of a pair without knowing
-what TrueRepo had said. A third one decided the 17 pairs where they differed or were not sure.
-For the agents, a copy had commits, about ten identical or edited files, or several README
-sentences in common with the project. That is close to TrueRepo's own idea of a copy.
+AI agents judged the pairs, not people. TrueRepo itself uses fixed rules and no AI. Two agents
+read both repositories of a pair without knowing what TrueRepo had said. A third one decided
+the 17 pairs where they differed or were not sure. For the agents, a copy had commits, about
+ten identical or edited files, or several README sentences in common with the project. That is
+close to TrueRepo's own idea of a copy.
 
 TrueRepo's rules were fixed before the first answer was read, and they were not changed
 afterwards.
@@ -98,10 +98,10 @@ On 27 December the scan of the same 100 projects was repeated with this search:
 | Few or no files in common | 223 | 223 |
 
 52 of the 318 new results were judged: all 16 in "Copy with a new download", and random samples
-of the other three groups. Two agents (Claude Fable 5.2) read each pair without knowing
-TrueRepo's group. They answered three questions: do the two share a substantial part, does the
-README offer a download of its own, and does the repository name the project as its source, in
-the README or the description? Their answers were the same for all 52 pairs.
+of the other three groups. Two agents read each pair without knowing TrueRepo's group. They
+answered three questions: do the two share a substantial part, does the README offer a download
+of its own, and does the repository name the project as its source, in the README or the
+description? Their answers were the same for all 52 pairs.
 
 | Group | New | Judged | Right |
 |---|---:|---:|---:|
@@ -191,11 +191,11 @@ results carry it, and 165 of them belong to two projects. Without such results, 
 a copy instead of 84.
 
 69 of the 399 new results were judged: all 27 in "Copy with a new download" that carry no note,
-random samples of the other three groups, and 8 results with the note. Two agents (Claude Opus
-5.6) read each pair without knowing TrueRepo's group or its note, and a third one decided the
-one pair where they differed. They answered the three questions [above](#the-search-by-commits)
-and two more: is the shared part the project's own work, or does it come from a library or an
-older project? And who had it first?
+random samples of the other three groups, and 8 results with the note. Two agents read each
+pair without knowing TrueRepo's group or its note, and a third one decided the one pair where
+they differed. They answered the three questions [above](#the-search-by-commits) and two more:
+is the shared part the project's own work, or does it come from a library or an older project?
+And who had it first?
 
 After that, the rules of both notes were changed, because the trial
 [below](#if-you-name-the-copy) showed that the original itself could be marked: until then, a
